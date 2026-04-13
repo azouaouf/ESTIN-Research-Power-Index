@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESTIN Research Power Index 2020–2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold: #B8860B;
+  --gold-light: #D4A017;
+  --gold-accent: #C9A84C;
+  --ink: #1A1A2E;
+  --ink-soft: #2D2D4E;
+  --paper: #FAFAF7;
+  --paper-warm: #F5F2EC;
+  --paper-mid: #EDE9E0;
+  --text-primary: #1C1C2E;
+  --text-secondary: #4A4A6A;
+  --text-muted: #8A8AA8;
+  --rule: #D8D4C8;
+  --rule-accent: rgba(184,134,11,0.25);
+  --tier1: #B8860B;
+  --tier2: #2E6DA4;
+  --tier3: #2E7D52;
+  --cit-color: #2E6DA4;
+  --h-color: #7B4EA6;
+  --i10-color: #2E7D52;
+  --ris-color: #B8860B;
+  --shadow-sm: 0 1px 4px rgba(0,0,0,0.06), 0 2px 12px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 20px rgba(0,0,0,0.08), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.1), 0 2px 8px rgba(0,0,0,0.06);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── MASTHEAD ── */
+.masthead {
+  background: var(--ink);
+  padding: 10px 60px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.masthead-left {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.38em;
+  text-transform: uppercase; color: var(--gold-accent);
+}
+.masthead-right {
+  font-size: 9px; font-weight: 300; letter-spacing: 0.18em;
+  text-transform: uppercase; color: rgba(255,255,255,0.45);
+}
+
+/* ── HEADER BAND ── */
+.header-band {
+  background: var(--paper-warm);
+  border-bottom: 3px solid var(--ink);
+  padding: 0 60px;
+}
+.header-inner {
+  display: flex; align-items: stretch;
+  border-left: 4px solid var(--gold);
+}
+.header-logo-col {
+  padding: 28px 40px 28px 32px;
+  border-right: 1px solid var(--rule);
+  display: flex; flex-direction: column; justify-content: center;
+}
+.logo-estin {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px; font-weight: 900; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--ink);
+}
+.logo-sub {
+  font-size: 8px; font-weight: 500; letter-spacing: 0.3em;
+  text-transform: uppercase; color: var(--text-muted); margin-top: 3px;
+}
+.header-title-col {
+  padding: 32px 40px; flex: 1;
+}
+.header-kicker {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.5em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
+}
+.header-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 900; line-height: 0.95; letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.header-title em { color: var(--gold); font-style: italic; }
+.header-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px; font-weight: 400; font-style: italic;
+  color: var(--text-secondary); margin-top: 10px;
+}
+.header-stats-col {
+  padding: 28px 40px; display: flex; flex-direction: column; justify-content: center;
+  gap: 18px; border-left: 1px solid var(--rule);
+}
+.h-stat-n {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px; font-weight: 700; color: var(--gold); line-height: 1;
+}
+.h-stat-l {
+  font-size: 8px; font-weight: 500; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--text-muted); margin-top: 2px;
+}
+.stats-row { display: flex; gap: 36px; }
+
+/* ── EDITORIAL ARTICLE ── */
+.editorial {
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--rule);
+  padding: 40px 60px;
+}
+.editorial-inner {
+  max-width: 900px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 2fr; gap: 48px; align-items: start;
+}
+.editorial-label {
+  font-size: 8px; font-weight: 700; letter-spacing: 0.5em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 14px;
+}
+.editorial-pull {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 700; line-height: 1.3;
+  color: var(--ink); border-left: 3px solid var(--gold); padding-left: 18px;
+}
+.editorial-body {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px; font-weight: 400; line-height: 1.8;
+  color: var(--text-secondary);
+}
+.editorial-body p { margin-bottom: 14px; }
+.editorial-body p:last-child { margin-bottom: 0; }
+.editorial-body strong { color: var(--ink); font-weight: 600; }
+.editorial-byline {
+  margin-top: 20px; padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font-size: 10px; font-weight: 600; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--text-muted);
+}
+
+/* ── FORMULA BAND ── */
+.formula-band {
+  background: var(--ink);
+  padding: 14px 60px;
+  display: flex; align-items: center; gap: 28px; flex-wrap: wrap;
+}
+.formula-label {
+  font-size: 8px; font-weight: 700; letter-spacing: 0.42em;
+  text-transform: uppercase; color: var(--gold); white-space: nowrap;
+}
+.formula-eq { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.f-term {
+  display: flex; flex-direction: column; align-items: center;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 3px; padding: 5px 12px;
+}
+.f-pct { font-size: 14px; font-weight: 800; line-height: 1; }
+.f-name { font-size: 7px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-top: 2px; }
+.f-term.ris .f-pct { color: var(--gold-accent); }
+.f-term.cit .f-pct { color: #7EB8D4; }
+.f-term.h   .f-pct { color: #C090E0; }
+.f-term.i10 .f-pct { color: #80C898; }
+.f-op { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.35); }
+.method-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.method-pill {
+  display: flex; align-items: center; gap: 5px;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 2px; padding: 4px 9px;
+  font-size: 8px; font-weight: 500; color: rgba(255,255,255,0.6);
+}
+.method-pill .badge {
+  background: var(--gold); color: var(--ink); font-weight: 800;
+  font-size: 8px; padding: 1px 5px; border-radius: 2px;
+}
+
+/* ── MAIN ── */
+.main { max-width: 1440px; margin: 0 auto; padding: 0 56px 80px; }
+
+/* ── SECTION RULE ── */
+.tier-section { margin-top: 52px; }
+.section-rule {
+  display: flex; align-items: center; gap: 18px;
+  padding-bottom: 16px; margin-bottom: 28px;
+  border-bottom: 2px solid var(--ink);
+}
+.section-rule-line {
+  flex: 1; height: 1px; background: var(--rule);
+}
+.tier-icon { font-size: 20px; }
+.tier-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px; font-weight: 700; color: var(--ink); line-height: 1;
+}
+.tier-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px; font-weight: 400; font-style: italic;
+  color: var(--text-muted); margin-top: 2px;
+}
+.tier-badge {
+  font-size: 8px; font-weight: 700; letter-spacing: 0.28em;
+  text-transform: uppercase; padding: 4px 12px; border-radius: 2px;
+  white-space: nowrap;
+}
+.tier-badge.g { background: rgba(184,134,11,0.1); border: 1px solid var(--gold); color: var(--gold); }
+.tier-badge.s { background: rgba(46,109,164,0.08); border: 1px solid var(--tier2); color: var(--tier2); }
+.tier-badge.b { background: rgba(46,125,82,0.08); border: 1px solid var(--tier3); color: var(--tier3); }
+
+/* ── CHAMPION ── */
+.champion {
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--gold);
+  border-radius: 4px; padding: 40px 48px;
+  display: grid; grid-template-columns: 90px 1fr auto;
+  gap: 36px; align-items: center; margin-bottom: 14px;
+  box-shadow: var(--shadow-lg);
+  position: relative; overflow: hidden;
+}
+.champion::after {
+  content: '';
+  position: absolute; top: -40px; right: -40px;
+  width: 220px; height: 220px;
+  background: radial-gradient(circle, rgba(184,134,11,0.06), transparent 70%);
+  pointer-events: none;
+}
+.champ-rank {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px; font-weight: 900; line-height: 1;
+  color: rgba(184,134,11,0.12); letter-spacing: -0.04em; user-select: none;
+}
+.champ-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px; font-weight: 700; letter-spacing: 0.01em;
+  color: var(--ink); margin-bottom: 5px;
+}
+.champ-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px; font-weight: 400; font-style: italic;
+  color: var(--gold); margin-bottom: 18px;
+}
+.pub-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.chip {
+  font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 3px 8px; border-radius: 2px;
+}
+.chip.a  { background: rgba(184,134,11,0.1); border: 1px solid rgba(184,134,11,0.35); color: var(--gold); }
+.chip.b  { background: rgba(46,109,164,0.08); border: 1px solid rgba(46,109,164,0.3); color: var(--tier2); }
+.chip.nc { background: rgba(120,120,140,0.08); border: 1px solid rgba(120,120,140,0.2); color: var(--text-muted); }
+.chip.cf { background: rgba(123,78,166,0.08); border: 1px solid rgba(123,78,166,0.25); color: var(--h-color); }
+.chip.bc { background: rgba(46,125,82,0.08); border: 1px solid rgba(46,125,82,0.25); color: var(--tier3); }
+.chip.pr { background: rgba(160,100,60,0.08); border: 1px solid rgba(160,100,60,0.25); color: #9A6040; }
+
+.scholar-bar { display: flex; gap: 24px; }
+.s-stat { display: flex; flex-direction: column; }
+.s-val { font-family: 'DM Sans', sans-serif; font-size: 18px; font-weight: 700; line-height: 1; }
+.s-val.cit { color: var(--cit-color); }
+.s-val.h   { color: var(--h-color); }
+.s-val.i10 { color: var(--i10-color); }
+.s-lbl { font-size: 8px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); margin-top: 3px; }
+
+.score-block { text-align: right; }
+.score-label { font-size: 8px; font-weight: 700; letter-spacing: 0.36em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 5px; }
+.score-composite {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px; font-weight: 900; color: var(--gold); line-height: 1; letter-spacing: -0.02em;
+}
+.score-unit { font-size: 11px; font-weight: 400; color: var(--text-muted); margin-top: 3px; }
+.score-ris { font-size: 11px; font-weight: 500; color: rgba(184,134,11,0.7); margin-top: 6px; }
+.total-badge {
+  display: inline-block; margin-top: 10px;
+  font-size: 8px; font-weight: 700; letter-spacing: 0.1em;
+  color: var(--gold); background: rgba(184,134,11,0.08);
+  border: 1px solid rgba(184,134,11,0.25); padding: 3px 10px; border-radius: 2px;
+}
+.breakdown { display: flex; gap: 3px; margin-top: 12px; align-items: center; }
+.b-seg { height: 4px; border-radius: 2px; }
+.b-seg.ris { background: var(--ris-color); }
+.b-seg.cit { background: var(--cit-color); }
+.b-seg.h   { background: var(--h-color); }
+.b-seg.i10 { background: var(--i10-color); }
+
+/* ── ELITE GRID ── */
+.elite-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.elite-card {
+  background: #fff; border: 1px solid var(--rule);
+  border-left: 3px solid var(--gold);
+  border-radius: 4px; padding: 22px 26px;
+  display: grid; grid-template-columns: 50px 1fr auto;
+  gap: 14px; align-items: start;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.elite-card:hover { box-shadow: var(--shadow-md); border-color: rgba(184,134,11,0.4); }
+.e-rank {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px; font-weight: 900; line-height: 1;
+  color: rgba(184,134,11,0.18); letter-spacing: -0.03em;
+}
+.e-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px;
+}
+.e-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.e-scholar { display: flex; gap: 14px; margin-top: 6px; }
+.e-sv { font-size: 13px; font-weight: 700; }
+.e-sv.cit { color: var(--cit-color); }
+.e-sv.h   { color: var(--h-color); }
+.e-sv.i10 { color: var(--i10-color); }
+.e-sl { font-size: 8px; color: var(--text-muted); letter-spacing: 0.1em; text-transform: uppercase; }
+.e-score-block { text-align: right; }
+.e-composite {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; font-weight: 700; color: var(--gold); line-height: 1;
+}
+.e-composite-sub { font-size: 8px; letter-spacing: 0.18em; color: var(--text-muted); margin-top: 2px; }
+.e-ris { font-size: 9px; color: rgba(184,134,11,0.65); margin-top: 3px; }
+
+/* ── ACHIEVERS ── */
+.achievers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.achiever-card {
+  background: #fff; border: 1px solid var(--rule);
+  border-left: 2px solid var(--tier2);
+  border-radius: 4px; padding: 15px 20px;
+  display: grid; grid-template-columns: 40px 1fr auto;
+  gap: 12px; align-items: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+.achiever-card:hover { box-shadow: var(--shadow-md); }
+.ac-rank {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; font-weight: 700; line-height: 1;
+  color: rgba(46,109,164,0.25);
+}
+.ac-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 3px;
+}
+.ac-detail { font-size: 9px; color: var(--text-muted); letter-spacing: 0.04em; }
+.ac-score {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px; font-weight: 700; color: var(--tier2); text-align: right;
+}
+.ac-score-sub { font-size: 7px; color: var(--text-muted); text-align: right; letter-spacing: 0.15em; }
+
+/* ── RISING STARS ── */
+.rising-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+.rising-card {
+  background: #fff; border: 1px solid var(--rule);
+  border-left: 2px solid rgba(46,125,82,0.4);
+  border-radius: 4px; padding: 13px 15px;
+  display: flex; align-items: center; gap: 10px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+.rising-card:hover { box-shadow: var(--shadow-md); }
+.r-rank {
+  font-size: 12px; font-weight: 700; color: rgba(46,125,82,0.4);
+  min-width: 26px;
+}
+.r-info { flex: 1; }
+.r-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 2px;
+}
+.r-detail { font-size: 8px; color: var(--text-muted); letter-spacing: 0.06em; text-transform: uppercase; }
+.r-score { font-size: 14px; font-weight: 700; color: var(--tier3); white-space: nowrap; }
+
+/* ── FULL TABLE ── */
+.full-table-wrap {
+  margin-top: 56px;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--ink);
+  border-radius: 4px; overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.table-head-strip {
+  background: var(--ink); padding: 16px 28px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.table-head-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px; font-weight: 700; color: #fff;
+}
+.table-head-sub {
+  font-size: 8px; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; color: rgba(255,255,255,0.4); margin-top: 2px;
+}
+.legend { display: flex; gap: 14px; }
+.legend-item {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 8px; font-weight: 500; letter-spacing: 0.06em; color: rgba(255,255,255,0.5);
+}
+.legend-dot { width: 7px; height: 7px; border-radius: 50%; }
+
+table { width: 100%; border-collapse: collapse; }
+thead th {
+  background: var(--paper-warm); padding: 10px 14px;
+  font-size: 8px; font-weight: 700; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--text-muted);
+  text-align: left; border-bottom: 1px solid var(--rule);
+}
+th.rc,td.rc { text-align: center; }
+th.rr,td.rr { text-align: right; }
+tbody tr { border-bottom: 1px solid var(--rule); transition: background 0.12s; }
+tbody tr:nth-child(even) { background: var(--paper-warm); }
+tbody tr:hover { background: rgba(184,134,11,0.04); }
+tbody td { padding: 10px 14px; font-size: 11px; color: var(--text-primary); vertical-align: middle; }
+.td-rank { font-weight: 700; font-size: 11px; color: var(--text-muted); }
+.td-name { font-family: 'Playfair Display', serif; font-size: 14px; font-weight: 600; }
+.td-composite { font-family: 'Playfair Display', serif; font-size: 15px; font-weight: 700; color: var(--gold); text-align: right; }
+.td-ris  { color: var(--ris-color); font-weight: 600; text-align: right; }
+.td-cit  { color: var(--cit-color); text-align: right; }
+.td-h    { color: var(--h-color); text-align: center; font-weight: 600; }
+.td-i10  { color: var(--i10-color); text-align: center; font-weight: 600; }
+.td-pubs { text-align: center; font-weight: 600; color: var(--text-secondary); }
+.td-a    { color: var(--gold); font-weight: 700; text-align: center; }
+.bar-cell { width: 90px; }
+.bar-track { height: 3px; background: var(--rule); border-radius: 2px; overflow: hidden; }
+.bar-fill  { height: 100%; border-radius: 2px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+.medal { font-size: 12px; margin-right: 3px; }
+.tier-dot {
+  display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px;
+  vertical-align: middle;
+}
+.tier-dot.t1 { background: var(--tier1); }
+.tier-dot.t2 { background: var(--tier2); }
+.tier-dot.t3 { background: var(--tier3); }
+.tier-dot.t4 { background: #bbb; }
+
+/* ── INSIGHTS ── */
+.insights {
+  margin-top: 48px;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--ink);
+  border-radius: 4px; padding: 32px 40px;
+  box-shadow: var(--shadow-sm);
+}
+.insights-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px; font-weight: 700; color: var(--ink); margin-bottom: 24px;
+  display: flex; align-items: center; gap: 14px;
+}
+.insights-title::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+.insight-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.insight-card {
+  background: #fff; border: 1px solid var(--rule);
+  border-radius: 3px; padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.insight-icon { font-size: 20px; margin-bottom: 10px; }
+.insight-head {
+  font-size: 9px; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
+}
+.insight-body {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px; font-weight: 400; color: var(--text-secondary); line-height: 1.65;
+}
+.insight-body strong { color: var(--ink); font-weight: 600; }
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--ink);
+  padding: 36px 60px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px;
+  margin-top: 60px;
+}
+.footer-left {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.45); line-height: 1.8;
+}
+.footer-right { text-align: right; }
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px; font-weight: 900; color: var(--gold-accent); letter-spacing: 0.06em;
+}
+.footer-logo span { color: rgba(255,255,255,0.65); font-weight: 300; }
+.footer-tagline {
+  font-size: 8px; letter-spacing: 0.32em; text-transform: uppercase; color: rgba(255,255,255,0.35);
+}
+
+/* ── PAGE DIVIDER ── */
+.page-divider {
+  display: flex; align-items: center; gap: 0;
+  margin: 48px 0 0; height: 1px;
+}
+.page-divider-inner {
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rule) 20%, var(--rule) 80%, transparent);
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width:960px){
+  .header-band, .masthead, .formula-band, .footer { padding-left: 20px; padding-right: 20px; }
+  .editorial { padding: 28px 20px; }
+  .editorial-inner { grid-template-columns: 1fr; gap: 20px; }
+  .main { padding: 0 18px 60px; }
+  .header-inner { flex-direction: column; }
+  .header-logo-col, .header-stats-col { border: none; border-top: 1px solid var(--rule); }
+  .champion { grid-template-columns: 1fr; padding: 26px 22px; }
+  .champ-rank { display: none; }
+  .score-block { text-align: left; }
+  .elite-grid, .achievers-grid, .insight-grid { grid-template-columns: 1fr; }
+  .rising-grid { grid-template-columns: 1fr 1fr; }
+  .footer { grid-template-columns: 1fr; }
+  .footer-right { text-align: left; }
+  .stats-row { flex-wrap: wrap; gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div class="masthead-left">ESTIN Research Power Index &nbsp;·&nbsp; Édition 2020–2026 &nbsp;·&nbsp; Score Composite v2</div>
+  <div class="masthead-right">École Supérieure en Sciences et Technologies de l'Informatique et du Numérique — Bejaia</div>
+</div>
+
+<!-- HEADER BAND -->
+<div class="header-band">
+  <div class="header-inner">
+    <div class="header-logo-col">
+      <div class="logo-estin">ESTIN</div>
+      <div class="logo-sub">Research</div>
+    </div>
+    <div class="header-title-col">
+      <div class="header-kicker">Classement Exclusif</div>
+      <h1 class="header-title">The ESTIN<br><em>Research Power Index</em></h1>
+      <p class="header-subtitle">Publications · Citations · h-index · i10-index — Le classement le plus complet de la recherche ESTIN</p>
+    </div>
+    <div class="header-stats-col">
+      <div class="stats-row">
+        <div>
+          <div class="h-stat-n">314</div>
+          <div class="h-stat-l">Publications</div>
+        </div>
+        <div>
+          <div class="h-stat-n">54</div>
+          <div class="h-stat-l">Chercheurs</div>
+        </div>
+        <div>
+          <div class="h-stat-n">4</div>
+          <div class="h-stat-l">Critères</div>
+        </div>
+        <div>
+          <div class="h-stat-n">RIS+</div>
+          <div class="h-stat-l">Score v2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDITORIAL ARTICLE -->
+<div class="editorial">
+  <div class="editorial-inner">
+    <div>
+      <div class="editorial-label">Éditorial</div>
+      <div class="editorial-pull">Mesurer ce qui compte vraiment : l'impact scientifique au cœur du projet ESTIN.</div>
+    </div>
+    <div class="editorial-body">
+      <p>Dans le monde académique, la production scientifique ne se résume plus à un simple décompte de publications. Ce qui importe, c'est l'<strong>empreinte</strong> laissée dans la communauté internationale : les articles qui sont lus, discutés, cités. C'est précisément cette ambition qui a présidé à la conception du <strong>ESTIN Research Power Index</strong>.</p>
+      <p>Pour la première fois, l'École Supérieure en Sciences et Technologies de l'Informatique et du Numérique dispose d'un outil de mesure composite qui agrège quatre dimensions complémentaires — qualité des publications, citations, h-index et i10-index — en un score unique, transparent et reproductible : le <strong>Score RIS+™</strong>. Ce classement couvre six années de production scientifique, de 2020 à 2026, et évalue 54 enseignants-chercheurs sur 314 publications analysées.</p>
+      <p>Le résultat est saisissant : ESTIN compte dans ses rangs des chercheurs dont les travaux sont cités dans le monde entier, des profils d'une rigueur méthodologique exemplaire, et une génération montante dont les trajectoires s'annoncent prometteuses. Ce classement n'est pas un verdict — c'est une <strong>photographie dynamique</strong> de l'excellence en construction.</p>
+      <div class="editorial-byline">ESTIN Research Power Index · Édition 2020–2026</div>
+    </div>
+  </div>
+</div>
+
+<!-- FORMULA BAND -->
+<div class="formula-band">
+  <div class="formula-label">Score Composite RIS+™</div>
+  <div class="formula-eq">
+    <div class="f-term ris"><span class="f-pct">40%</span><span class="f-name">RIS™ Pubs</span></div>
+    <span class="f-op">+</span>
+    <div class="f-term cit"><span class="f-pct">30%</span><span class="f-name">Citations</span></div>
+    <span class="f-op">+</span>
+    <div class="f-term h"><span class="f-pct">20%</span><span class="f-name">h-index</span></div>
+    <span class="f-op">+</span>
+    <div class="f-term i10"><span class="f-pct">10%</span><span class="f-name">i10-index</span></div>
+  </div>
+  <div class="method-pills">
+    <div class="method-pill"><span class="badge">A</span>10 pts</div>
+    <div class="method-pill"><span class="badge">B</span>7 pts</div>
+    <div class="method-pill"><span class="badge">NC/Conf</span>4 pts</div>
+    <div class="method-pill"><span class="badge">BC</span>3 pts</div>
+    <div class="method-pill"><span class="badge">Pre</span>1 pt</div>
+    <div class="method-pill"><span class="badge">+20%</span>1er auteur</div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- ══ TIER 1 ══ -->
+<div class="tier-section">
+  <div class="section-rule">
+    <div class="tier-icon">🏆</div>
+    <div>
+      <div class="tier-name">The Elite Tier</div>
+      <div class="tier-sub">Le Sommet Absolu — Publications &amp; Impact mondial</div>
+    </div>
+    <div class="section-rule-line"></div>
+    <div class="tier-badge g">Top 10 · Les Intouchables</div>
+  </div>
+
+  <!-- CHAMPION -->
+  <div class="champion">
+    <div class="champ-rank">#1</div>
+    <div>
+      <div class="champ-name">TARI</div>
+      <div class="champ-tagline">Champion absolu sur les 4 dimensions · 38 publications · h=24 · 2306 citations</div>
+      <div class="pub-chips">
+        <span class="chip a">14 × Classe A</span>
+        <span class="chip b">12 × Classe B</span>
+        <span class="chip nc">3 × NC</span>
+        <span class="chip cf">5 × Conf.</span>
+        <span class="chip bc">4 × Chapitres</span>
+      </div>
+      <div class="scholar-bar">
+        <div class="s-stat"><span class="s-val cit">2 306</span><span class="s-lbl">Citations</span></div>
+        <div class="s-stat"><span class="s-val h">24</span><span class="s-lbl">h-index</span></div>
+        <div class="s-stat"><span class="s-val i10">50</span><span class="s-lbl">i10-index</span></div>
+      </div>
+      <div class="breakdown" title="Décomposition du score">
+        <div class="b-seg ris" style="width:160px"></div>
+        <div class="b-seg cit" style="width:120px"></div>
+        <div class="b-seg h"   style="width:80px"></div>
+        <div class="b-seg i10" style="width:40px"></div>
+      </div>
+    </div>
+    <div class="score-block">
+      <div class="score-label">Score Composite RIS+™</div>
+      <div class="score-composite">100</div>
+      <div class="score-unit">/ 100 points</div>
+      <div class="score-ris">RIS™ brut : 269.4 pts</div>
+      <div class="total-badge">38 publications · 1er rang toutes catégories</div>
+    </div>
+  </div>
+
+  <!-- RANKS 2–10 -->
+  <div class="elite-grid">
+
+    <div class="elite-card">
+      <div class="e-rank">#2</div>
+      <div>
+        <div class="e-name">AZOUAOU</div>
+        <div class="e-chips">
+          <span class="chip a">4A</span><span class="chip b">8B</span>
+          <span class="chip nc">3NC</span><span class="chip cf">10 Conf.</span>
+          <span class="chip bc">2BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">1 423</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">19</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">37</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">64.88</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">RIS™ 155.8 · 28 pubs</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#3</div>
+      <div>
+        <div class="e-name">SEBAA</div>
+        <div class="e-chips">
+          <span class="chip a">9A</span><span class="chip b">3B</span>
+          <span class="chip nc">2NC</span><span class="chip cf">4 Conf.</span>
+          <span class="chip bc">3BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">1 719</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">11</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">12</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">55.70</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">RIS™ 146.6 · 22 pubs · Forte citation</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#4</div>
+      <div>
+        <div class="e-name">ELMIR</div>
+        <div class="e-chips">
+          <span class="chip a">5A</span><span class="chip b">4B</span>
+          <span class="chip nc">7NC</span><span class="chip cf">8 Conf.</span>
+          <span class="chip pr">3 Pre.</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">497</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">10</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">11</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">39.42</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">RIS™ 151.0 · 29 pubs · 5× 1er auteur</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#5</div>
+      <div>
+        <div class="e-name">AHMED NACER</div>
+        <div class="e-chips">
+          <span class="chip a">2A</span><span class="chip nc">1NC</span>
+          <span class="chip cf">2 Conf.</span><span class="chip bc">2BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">1 000</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">14</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">22</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">34.96</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">Impact antérieur très fort · Chercheur senior</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#6</div>
+      <div>
+        <div class="e-name">HADJOUT</div>
+        <div class="e-chips">
+          <span class="chip a">5A</span><span class="chip b">1B</span>
+          <span class="chip cf">2 Conf.</span><span class="chip bc">2BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">1 214</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">3</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">3</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">30.42</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">Citations massives sur quelques articles clés</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#7</div>
+      <div>
+        <div class="e-name">BOUACH</div>
+        <div class="e-chips">
+          <span class="chip a">12A</span><span class="chip nc">1NC</span>
+          <span class="chip pr">1 Pre.</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">156</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">6</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">6</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">28.10</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">86% Classe A — Précision absolue</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#8</div>
+      <div>
+        <div class="e-name">ALKAMA</div>
+        <div class="e-chips">
+          <span class="chip a">6A</span><span class="chip cf">2 Conf.</span>
+          <span class="chip bc">1BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">55</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">3</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">1</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">15.26</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">67% Classe A · 5× 1er auteur</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#9</div>
+      <div>
+        <div class="e-name">ZAOUCHE</div>
+        <div class="e-chips">
+          <span class="chip a">2A</span><span class="chip b">1B</span>
+          <span class="chip nc">2NC</span><span class="chip cf">1 Conf.</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">244</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">6</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">6</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">15.16</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">Citations solides · 6 pubs</div>
+      </div>
+    </div>
+
+    <div class="elite-card">
+      <div class="e-rank">#10</div>
+      <div>
+        <div class="e-name">AMARA</div>
+        <div class="e-chips">
+          <span class="chip a">1A</span><span class="chip b">2B</span>
+          <span class="chip cf">1 Conf.</span><span class="chip bc">1BC</span>
+        </div>
+        <div class="e-scholar">
+          <div><span class="e-sv cit">253</span><br><span class="e-sl">Citations</span></div>
+          <div><span class="e-sv h">7</span><br><span class="e-sl">h-index</span></div>
+          <div><span class="e-sv i10">5</span><br><span class="e-sl">i10</span></div>
+        </div>
+      </div>
+      <div class="e-score-block">
+        <div class="e-composite">14.73</div>
+        <div class="e-composite-sub">/ 100 RIS+™</div>
+        <div class="e-ris">Fort impact relatif sur peu de publications</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ TIER 2 ══ -->
+<div class="tier-section">
+  <div class="section-rule">
+    <div class="tier-icon">🌟</div>
+    <div>
+      <div class="tier-name">The High Achievers</div>
+      <div class="tier-sub">Profils solides &amp; trajectoires confirmées</div>
+    </div>
+    <div class="section-rule-line"></div>
+    <div class="tier-badge s">Rangs 11–25 · Le Second Souffle</div>
+  </div>
+  <div class="achievers-grid">
+    <div class="achiever-card"><div class="ac-rank">#11</div><div><div class="ac-name">KHERBACHI</div><div class="ac-detail">12 pubs · 2B · 8NC · Cit:105 · h:5 · i10:2</div></div><div><div class="ac-score">13.80</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#12</div><div><div class="ac-name">ZENADJI</div><div class="ac-detail">6 pubs · 2A · 2B · Cit:68 · h:5 · i10:3</div></div><div><div class="ac-score">11.89</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#13</div><div><div class="ac-name">BOUSLA</div><div class="ac-detail">6 pubs · 3A · 1B · Cit:25 · h:4 · 6× 1er auteur</div></div><div><div class="ac-score">11.68</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#14</div><div><div class="ac-name">HARFOUCHE</div><div class="ac-detail">4 pubs · 3A · 1B · Cit:54 · h:3 · 75% Classe A</div></div><div><div class="ac-score">10.19</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#15</div><div><div class="ac-name">BERBAGUE</div><div class="ac-detail">4 pubs · 1A · 2B · Cit:56 · h:4 · i10:2</div></div><div><div class="ac-score">9.12</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#16</div><div><div class="ac-name">MEDJOUDJ</div><div class="ac-detail">7 pubs · 3B · 1NC · Cit:93 · h:2 · i10:3</div></div><div><div class="ac-score">8.94</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#17</div><div><div class="ac-name">ISSAADI</div><div class="ac-detail">8 pubs · 1A · 1B · 5 Conf. · Cit:8 · h:2</div></div><div><div class="ac-score">8.39</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#18</div><div><div class="ac-name">CHEKLAT</div><div class="ac-detail">3 pubs · 1A · Cit:44 · h:4 · i10:3 · Bon ratio impact</div></div><div><div class="ac-score">7.48</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#19</div><div><div class="ac-name">DJENADI</div><div class="ac-detail">3 pubs · 1A · 2B · Cit:31 · h:3 · i10:2</div></div><div><div class="ac-score">7.37</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#20</div><div><div class="ac-name">ALLAMA</div><div class="ac-detail">3 pubs · 3A · 100% Classe A · Cit:13 · h:2</div></div><div><div class="ac-score">7.18</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#21</div><div><div class="ac-name">AIT TALEB</div><div class="ac-detail">3 pubs · 2A · 1BC · Cit:5 · h:2 · 3× 1er auteur</div></div><div><div class="ac-score">5.83</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#22</div><div><div class="ac-name">HAMMADOUCHE</div><div class="ac-detail">Cit:77 · h:5 · i10:2 · Héritage de publications antérieures</div></div><div><div class="ac-score">5.57</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#23</div><div><div class="ac-name">TOULOUM</div><div class="ac-detail">3 pubs · 1A · 1B · 1BC · Cit:17 · h:2 · 3× 1er auteur</div></div><div><div class="ac-score">5.45</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#24</div><div><div class="ac-name">HAFHOUF</div><div class="ac-detail">2 pubs · 1A · Cit:37 · h:2 · i10:2 · Fort ratio</div></div><div><div class="ac-score">5.04</div><div class="ac-score-sub">RIS+™</div></div></div>
+    <div class="achiever-card"><div class="ac-rank">#25</div><div><div class="ac-name">BOUREDJA</div><div class="ac-detail">5 pubs · 1B · 4NC · Cit:7 · h:1 · 4× 1er auteur</div></div><div><div class="ac-score">4.81</div><div class="ac-score-sub">RIS+™</div></div></div>
+  </div>
+</div>
+
+<!-- ══ TIER 3 ══ -->
+<div class="tier-section">
+  <div class="section-rule">
+    <div class="tier-icon">🚀</div>
+    <div>
+      <div class="tier-name">Mentions Honorables &amp; Rising Stars</div>
+      <div class="tier-sub">Potentiel, Dynamisme &amp; Trajectoire en construction</div>
+    </div>
+    <div class="section-rule-line"></div>
+    <div class="tier-badge b">Rangs 26–54 · Les Étoiles Montantes</div>
+  </div>
+  <div class="rising-grid">
+    <div class="rising-card"><div class="r-rank">#26</div><div class="r-info"><div class="r-name">DAOUDI</div><div class="r-detail">1BC · Cit:45 · h:4 · i10:1</div></div><div class="r-score">4.65</div></div>
+    <div class="rising-card"><div class="r-rank">#27</div><div class="r-info"><div class="r-name">DJABRI</div><div class="r-detail">2 pubs · 1A · 1B · Cit:8 · h:2</div></div><div class="r-score">4.50</div></div>
+    <div class="rising-card"><div class="r-rank">#28</div><div class="r-info"><div class="r-name">BOUTERNIKH</div><div class="r-detail">3 pubs · 2B · 1NC · Cit:2 · h:1</div></div><div class="r-score">3.86</div></div>
+    <div class="rising-card"><div class="r-rank">#29</div><div class="r-info"><div class="r-name">KACI</div><div class="r-detail">4 pubs · 4NC · Cit:5 · h:1 · 3× 1er</div></div><div class="r-score">3.63</div></div>
+    <div class="rising-card"><div class="r-rank">#30</div><div class="r-info"><div class="r-name">OULEFKI</div><div class="r-detail">5 pubs · 1A · 3 Conf. · 1Pre.</div></div><div class="r-score">3.53</div></div>
+    <div class="rising-card"><div class="r-rank">#31</div><div class="r-info"><div class="r-name">BOUCHOUCHA</div><div class="r-detail">1B · Cit:6 · h:2 · 1× 1er auteur</div></div><div class="r-score">2.99</div></div>
+    <div class="rising-card"><div class="r-rank">#32</div><div class="r-info"><div class="r-name">BOUGLIMINA</div><div class="r-detail">1A · Cit:18 · h:1 · i10:1</div></div><div class="r-score">2.75</div></div>
+    <div class="rising-card"><div class="r-rank">#33</div><div class="r-info"><div class="r-name">KHALFI</div><div class="r-detail">1A · Cit:9 · h:1 · 1× 1er auteur</div></div><div class="r-score">2.73</div></div>
+    <div class="rising-card"><div class="r-rank">#34</div><div class="r-info"><div class="r-name">BRAHMI</div><div class="r-detail">Cit:34 · h:2 · i10:1 · Héritage solide</div></div><div class="r-score">2.31</div></div>
+    <div class="rising-card"><div class="r-rank">#35</div><div class="r-info"><div class="r-name">LEKEHALI</div><div class="r-detail">2 pubs · 1Conf. · 1BC · Cit:8 · 2× 1er</div></div><div class="r-score">2.18</div></div>
+    <div class="rising-card"><div class="r-rank">#36</div><div class="r-info"><div class="r-name">BENSLIMANE</div><div class="r-detail">Cit:20 · h:2 · i10:1</div></div><div class="r-score">2.13</div></div>
+    <div class="rising-card"><div class="r-rank">#37</div><div class="r-info"><div class="r-name">YAHIAOUI</div><div class="r-detail">1A · Cit:2 · 1× 1er auteur</div></div><div class="r-score">1.81</div></div>
+    <div class="rising-card"><div class="r-rank">#38</div><div class="r-info"><div class="r-name">AMROUNI</div><div class="r-detail">1A · 1 pub · 1× 1er auteur</div></div><div class="r-score">1.78</div></div>
+    <div class="rising-card"><div class="r-rank">#39</div><div class="r-info"><div class="r-name">KHALFOUNE</div><div class="r-detail">1A · 1 pub · 1× 1er auteur</div></div><div class="r-score">1.78</div></div>
+    <div class="rising-card"><div class="r-rank">#40</div><div class="r-info"><div class="r-name">CHELOUAH</div><div class="r-detail">Cit:101 — Potentiel non encore capturé</div></div><div class="r-score">1.31</div></div>
+    <div class="rising-card"><div class="r-rank">#41</div><div class="r-info"><div class="r-name">GHEZZALI</div><div class="r-detail">Cit:11 · h:1 · i10:1</div></div><div class="r-score">1.18</div></div>
+    <div class="rising-card"><div class="r-rank">#42</div><div class="r-info"><div class="r-name">BEHLOUL</div><div class="r-detail">Cit:8 · h:1</div></div><div class="r-score">0.94</div></div>
+    <div class="rising-card"><div class="r-rank">#43</div><div class="r-info"><div class="r-name">BOUCHEFRA</div><div class="r-detail">Cit:7 · h:1</div></div><div class="r-score">0.92</div></div>
+    <div class="rising-card"><div class="r-rank">#44</div><div class="r-info"><div class="r-name">MEDDOURENE</div><div class="r-detail">Cit:3 · h:1</div></div><div class="r-score">0.87</div></div>
+    <div class="rising-card"><div class="r-rank">#45</div><div class="r-info"><div class="r-name">SACI</div><div class="r-detail">1 Conf. · 1 pub</div></div><div class="r-score">0.59</div></div>
+    <div class="rising-card"><div class="r-rank">#46</div><div class="r-info"><div class="r-name">BELMAHDI</div><div class="r-detail">Cit:39 — Citations sans publications listées</div></div><div class="r-score">0.51</div></div>
+    <div class="rising-card"><div class="r-rank">#47</div><div class="r-info"><div class="r-name">MOUSSAOUI</div><div class="r-detail">1BC · Cit:1</div></div><div class="r-score">0.46</div></div>
+    <div class="rising-card"><div class="r-rank">#48</div><div class="r-info"><div class="r-name">DJEDOUI</div><div class="r-detail">Cit:33 — Publications antérieures</div></div><div class="r-score">0.43</div></div>
+    <div class="rising-card"><div class="r-rank">#49</div><div class="r-info"><div class="r-name">CHERFAOUI</div><div class="r-detail">Cit:21</div></div><div class="r-score">0.27</div></div>
+    <div class="rising-card"><div class="r-rank">#50</div><div class="r-info"><div class="r-name">KHTAOUI</div><div class="r-detail">Cit:19</div></div><div class="r-score">0.25</div></div>
+    <div class="rising-card"><div class="r-rank">#51</div><div class="r-info"><div class="r-name">AMIOUR</div><div class="r-detail">Cit:9</div></div><div class="r-score">0.12</div></div>
+    <div class="rising-card"><div class="r-rank">#52</div><div class="r-info"><div class="r-name">AZAZGA</div><div class="r-detail">Cit:3</div></div><div class="r-score">0.04</div></div>
+    <div class="rising-card"><div class="r-rank">#53</div><div class="r-info"><div class="r-name">BENZENATI</div><div class="r-detail">Cit:2</div></div><div class="r-score">0.03</div></div>
+    <div class="rising-card"><div class="r-rank">#54</div><div class="r-info"><div class="r-name">HAMIDOUCHE</div><div class="r-detail">Cit:1</div></div><div class="r-score">0.01</div></div>
+  </div>
+</div>
+
+<!-- ══ INSIGHTS ══ -->
+<div class="insights">
+  <div class="insights-title">📊 &nbsp;Insights Éditoriaux</div>
+  <div class="insight-grid">
+
+    <div class="insight-card">
+      <div class="insight-icon">💎</div>
+      <div class="insight-head">Profils d'Excellence Pure</div>
+      <div class="insight-body">
+        <strong>BOUACH (#7)</strong> est le cas le plus remarquable : 86% de Classe A sur 14 publications — un taux de sélectivité exceptionnel. Son travail mathématique de haute précision devrait voir son impact citationnel croître fortement dans les prochaines années. <strong>ALLAMA</strong> : 3 articles, 3 Classe A, 3 fois 1er auteur. Efficacité parfaite.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">⚡</div>
+      <div class="insight-head">Un Héritage Scientifique Vivant</div>
+      <div class="insight-body">
+        Plusieurs enseignants comme <strong>CHELOUAH (101 cit.)</strong>, <strong>BELMAHDI (39 cit.)</strong>, <strong>DJEDOUI (33 cit.)</strong> accumulent des citations sur des travaux publiés avant la période analysée. C'est le signe d'une œuvre scientifique qui continue de nourrir la communauté internationale bien au-delà de sa date de publication — une reconnaissance durable.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">🎭</div>
+      <div class="insight-head">L'École des Styles</div>
+      <div class="insight-body">
+        ESTIN abrite trois archétypes de chercheurs d'excellence : le <em>prolifique cité</em> (<strong>TARI, AZOUAOU, SEBAA</strong>), le <em>senior à héritage durable</em> (<strong>AHMED NACER, HADJOUT</strong>) et le <em>précis qualitativiste</em> (<strong>BOUACH, ALLAMA</strong>). Cette diversité est une richesse institutionnelle — aucun modèle unique ne domine.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">🤝</div>
+      <div class="insight-head">La Force du Collectif</div>
+      <div class="insight-body">
+        Parmi les 54 enseignants évalués, près de <strong>60% du corps enseignant</strong> est actif en recherche avec au moins une publication référencée sur la période. Un socle remarquable pour une école de taille intermédiaire, et le signe d'une culture de la recherche profondément ancrée à ESTIN.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">⏳</div>
+      <div class="insight-head">Des Travaux qui Durent</div>
+      <div class="insight-body">
+        <strong>AHMED NACER (h=14, 1000 cit.)</strong> et <strong>HADJOUT (1214 cit.)</strong> illustrent un phénomène rare : leurs publications continuent d'être massivement citées des années après leur parution. C'est la définition même de l'impact scientifique durable — des travaux fondateurs qui font référence dans leur domaine.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">📐</div>
+      <div class="insight-head">Le h-index ne ment pas</div>
+      <div class="insight-body">
+        <strong>AMARA (h=7)</strong>, <strong>ZAOUCHE (h=6)</strong>, <strong>BOUACH (h=6)</strong> affichent des h-index solides avec un volume de publications modéré. C'est la marque d'articles qui ont réellement marqué leur domaine. La qualité prime sur la quantité — et ce classement le prouve.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">✍️</div>
+      <div class="insight-head">La Génération du Premier Rang</div>
+      <div class="insight-body">
+        <strong>BOUSLA (6×)</strong>, <strong>ALKAMA (5×)</strong>, <strong>BOUACH (5×)</strong>, <strong>ELMIR (5×)</strong> signent systématiquement en premier auteur. C'est l'indicateur le plus direct de leadership intellectuel : ces enseignants conçoivent, dirigent et assument pleinement leurs travaux de recherche.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">🎯</div>
+      <div class="insight-head">Efficacité Maximale</div>
+      <div class="insight-body">
+        <strong>ALLAMA, AIT TALEB, TOULOUM, KHALFI, YAHIAOUI, AMROUNI, KHALFOUNE</strong> publient peu mais signent toujours en premier auteur, avec un taux de Classe A ou B parmi les meilleurs du classement. Un ratio qualité/volume exemplaire qui témoigne d'une exigence scientifique sans compromis.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">🌱</div>
+      <div class="insight-head">Un Écosystème en Construction</div>
+      <div class="insight-body">
+        La présence de 22 enseignants dans les tiers 3 et 4 avec au moins une publication ou des citations actives montre qu'ESTIN dispose d'un vivier scientifique en montée en puissance. Les prochaines éditions de ce classement pourraient réserver de belles surprises.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">🌍</div>
+      <div class="insight-head">ESTIN sur la Carte Internationale</div>
+      <div class="insight-body">
+        Les publications Classe A des chercheurs du Top 10 couvrent des revues indexées <strong>Scopus</strong> et <strong>Web of Science</strong>. ESTIN est présente dans les bases de données scientifiques mondiales — une visibilité internationale que peu d'écoles algériennes de même taille peuvent revendiquer.
+      </div>
+    </div>
+
+    <div class="insight-card">
+      <div class="insight-icon">📈</div>
+      <div class="insight-head">Un Classement Vivant</div>
+      <div class="insight-body">
+        Le Score RIS+™ est conçu pour évoluer : chaque nouvelle publication, chaque nouvelle citation fait progresser le classement. C'est un <strong>outil de pilotage dynamique</strong>, pas un verdict figé — et les trajectoires de plusieurs enseignants suggèrent des progressions importantes à venir.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ FULL TABLE ══ -->
+<div class="full-table-wrap">
+  <div class="table-head-strip">
+    <div>
+      <div class="table-head-title">Tableau Complet — Score Composite RIS+™</div>
+      <div class="table-head-sub">Toutes dimensions · 2020–2026 · 54 chercheurs évalués</div>
+    </div>
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot" style="background:var(--ris-color)"></div>RIS™ Pubs</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--cit-color)"></div>Citations</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--h-color)"></div>h-index</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--i10-color)"></div>i10-index</div>
+    </div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Rang</th>
+        <th>Chercheur</th>
+        <th class="rr">Score RIS+™</th>
+        <th class="rr">RIS™</th>
+        <th class="rr">Citations</th>
+        <th class="rc">h</th>
+        <th class="rc">i10</th>
+        <th class="rc">A</th>
+        <th class="rc">B</th>
+        <th class="rc">Total</th>
+        <th class="rc">1er</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="tbl-body"></tbody>
+  </table>
+</div>
+
+</div><!-- /main -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-left">
+    <strong style="color:rgba(255,255,255,0.85);font-family:'Playfair Display',serif;font-size:15px;">Méthodologie Score Composite RIS+™ v2</strong>
+    <div style="margin-top:14px;font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:300;color:rgba(255,255,255,0.5);line-height:1.85;">
+      <p>Le <strong style="color:rgba(255,255,255,0.75)">Score RIS+™</strong> combine quatre indicateurs normalisés sur une échelle de 0 à 100 :</p>
+      <ul style="margin:10px 0 10px 18px;list-style:disc;">
+        <li><strong style="color:rgba(255,255,255,0.65)">RIS™ Pubs (40%)</strong> — qualité et rang d'auteur des publications 2020–2026 (Classe A=10 pts, B=7, NC/Conf=4, BC=3, Pre=1 ; bonus +20% si 1er auteur)</li>
+        <li><strong style="color:rgba(255,255,255,0.65)">Citations Google Scholar (30%)</strong> — impact réel et rayonnement dans la communauté</li>
+        <li><strong style="color:rgba(255,255,255,0.65)">h-index (20%)</strong> — consistance de l'impact sur l'ensemble de la carrière</li>
+        <li><strong style="color:rgba(255,255,255,0.65)">i10-index (10%)</strong> — nombre de publications ayant recueilli au moins 10 citations</li>
+      </ul>
+      <p>Les valeurs manquantes sont traitées comme zéro. Le score final est normalisé sur 100 en prenant le chercheur le mieux classé comme référence.</p>
+
+      <div style="margin-top:18px;padding:14px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:3px;">
+        <div style="font-size:10px;font-weight:700;letter-spacing:0.25em;text-transform:uppercase;color:rgba(201,168,76,0.8);margin-bottom:10px;">Exemple de calcul — AZOUAOU (#2)</div>
+        <div style="font-size:12px;line-height:1.9;">
+          <span style="color:rgba(255,255,255,0.45)">Publications :</span> 4A (×10) + 8B (×7) + 3NC (×4) + 10 Conf. (×4) + 2BC (×3) = 40+56+12+40+6 = <strong style="color:rgba(201,168,76,0.8)">154 pts bruts</strong> (+ bonus 1er auteur sur certaines = <strong style="color:rgba(201,168,76,0.8)">RIS™ 155.8</strong>)<br>
+          <span style="color:rgba(255,255,255,0.45)">Score normalisé RIS™ :</span> 155.8 / 269.4 (max TARI) × 100 × 40% = <strong style="color:rgba(201,168,76,0.8)">23.12</strong><br>
+          <span style="color:rgba(255,255,255,0.45)">Citations :</span> 1423 / 2306 (max) × 100 × 30% = <strong style="color:rgba(201,168,76,0.8)">18.49</strong><br>
+          <span style="color:rgba(255,255,255,0.45)">h-index :</span> 19 / 24 (max) × 100 × 20% = <strong style="color:rgba(201,168,76,0.8)">15.83</strong><br>
+          <span style="color:rgba(255,255,255,0.45)">i10-index :</span> 37 / 50 (max) × 100 × 10% = <strong style="color:rgba(201,168,76,0.8)">7.40</strong><br>
+          <span style="color:rgba(255,255,255,0.45)">Score composite RIS+™ :</span> 23.12 + 18.49 + 15.83 + 7.40 = <strong style="color:#C9A84C;font-size:14px;">64.84 / 100</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-right" style="display:flex;flex-direction:column;justify-content:space-between;gap:32px;">
+    <div style="text-align:right;">
+      <div class="footer-logo">ESTIN <span>Research</span></div>
+      <div class="footer-tagline">Power Index 2020–2026 · Score Composite v2</div>
+      <div style="margin-top:12px;font-size:11px;color:rgba(255,255,255,0.35);font-family:'Cormorant Garamond',serif;font-style:italic;line-height:1.7;">
+        École Supérieure en Sciences et Technologies<br>de l'Informatique et du Numérique<br>Amizour, Bejaia — Algérie
+      </div>
+    </div>
+
+    <!-- ABYSOFT ATTRIBUTION -->
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);border-radius:4px;padding:18px 20px;text-align:right;">
+      <div style="font-size:8px;font-weight:700;letter-spacing:0.35em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:12px;">Source des données</div>
+      <div style="display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-bottom:12px;">
+        <!-- ABYSOFT logo SVG inline -->
+        <svg width="80" height="28" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="0" width="200" height="60" rx="4" fill="none"/>
+          <!-- Abstract A symbol -->
+          <polygon points="20,50 35,10 50,50" fill="none" stroke="#C9A84C" stroke-width="3.5" stroke-linejoin="round"/>
+          <line x1="26" y1="36" x2="44" y2="36" stroke="#C9A84C" stroke-width="2.5"/>
+          <!-- ABYSOFT text -->
+          <text x="60" y="38" font-family="'DM Sans', sans-serif" font-weight="800" font-size="22" fill="rgba(255,255,255,0.85)" letter-spacing="1">ABYSOFT</text>
+        </svg>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:300;color:rgba(255,255,255,0.45);line-height:1.75;text-align:right;">
+        Les données de ce classement ont été collectées, vérifiées et compilées grâce à <strong style="color:rgba(255,255,255,0.65)">Valoria</strong>, solution de valorisation de la production scientifique développée par <strong style="color:rgba(255,255,255,0.65)">ABYSOFT</strong>, entreprise algérienne spécialisée dans les solutions numériques pour l'enseignement supérieur — également éditrice de <em>DETECTIA</em>, solution d'intégrité scientifique.
+      </div>
+      <a href="https://www.abysoft.dz/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:9px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:rgba(201,168,76,0.8);text-decoration:none;border:1px solid rgba(201,168,76,0.25);padding:5px 12px;border-radius:2px;transition:border-color 0.2s;">
+        www.abysoft.dz &nbsp;↗
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+const data = [
+  {rank:1,name:"TARI",composite:100,ris:269.4,cit:2306,h:24,i10:50,a:14,b:12,total:38,first:1},
+  {rank:2,name:"AZOUAOU",composite:64.88,ris:155.8,cit:1423,h:19,i10:37,a:4,b:8,total:28,first:1},
+  {rank:3,name:"SEBAA",composite:55.70,ris:146.6,cit:1719,h:11,i10:12,a:9,b:3,total:22,first:2},
+  {rank:4,name:"ELMIR",composite:39.42,ris:151.0,cit:497,h:10,i10:11,a:5,b:4,total:29,first:5},
+  {rank:5,name:"AHMED NACER",composite:34.96,ris:39.6,cit:1000,h:14,i10:22,a:2,b:0,total:7,first:2},
+  {rank:6,name:"HADJOUT",composite:30.42,ris:77.6,cit:1214,h:3,i10:3,a:5,b:1,total:10,first:4},
+  {rank:7,name:"BOUACH",composite:28.10,ris:133.8,cit:156,h:6,i10:6,a:12,b:0,total:14,first:5},
+  {rank:8,name:"ALKAMA",composite:15.26,ris:79.8,cit:55,h:3,i10:1,a:6,b:0,total:9,first:5},
+  {rank:9,name:"ZAOUCHE",composite:15.16,ris:39.0,cit:244,h:6,i10:6,a:2,b:1,total:6,first:0},
+  {rank:10,name:"AMARA",composite:14.73,ris:31.0,cit:253,h:7,i10:5,a:1,b:2,total:5,first:0},
+  {rank:11,name:"KHERBACHI",composite:13.80,ris:53.0,cit:105,h:5,i10:2,a:0,b:2,total:12,first:0},
+  {rank:12,name:"ZENADJI",composite:11.89,ris:42.0,cit:68,h:5,i10:3,a:2,b:2,total:6,first:0},
+  {rank:13,name:"BOUSLA",composite:11.68,ris:54.0,cit:25,h:4,i10:0,a:3,b:1,total:6,first:6},
+  {rank:14,name:"HARFOUCHE",composite:10.19,ris:44.4,cit:54,h:3,i10:2,a:3,b:1,total:4,first:4},
+  {rank:15,name:"BERBAGUE",composite:9.12,ris:31.4,cit:56,h:4,i10:2,a:1,b:2,total:4,first:2},
+  {rank:16,name:"MEDJOUDJ",composite:8.94,ris:36.8,cit:93,h:2,i10:3,a:0,b:3,total:7,first:2},
+  {rank:17,name:"ISSAADI",composite:8.39,ris:44.6,cit:8,h:2,i10:0,a:1,b:1,total:8,first:3},
+  {rank:18,name:"CHEKLAT",composite:7.48,ris:20.0,cit:44,h:4,i10:3,a:1,b:0,total:3,first:1},
+  {rank:19,name:"DJENADI",composite:7.37,ris:27.4,cit:31,h:3,i10:2,a:1,b:2,total:3,first:2},
+  {rank:20,name:"ALLAMA",composite:7.18,ris:36.0,cit:13,h:2,i10:0,a:3,b:0,total:3,first:3},
+  {rank:21,name:"AIT TALEB",composite:5.83,ris:27.6,cit:5,h:2,i10:0,a:2,b:0,total:3,first:3},
+  {rank:22,name:"HAMMADOUCHE",composite:5.57,ris:0,cit:77,h:5,i10:2,a:0,b:0,total:0,first:0},
+  {rank:23,name:"TOULOUM",composite:5.45,ris:24.0,cit:17,h:2,i10:0,a:1,b:1,total:3,first:3},
+  {rank:24,name:"HAFHOUF",composite:5.04,ris:16.8,cit:37,h:2,i10:2,a:1,b:0,total:2,first:2},
+  {rank:25,name:"BOUREDJA",composite:4.81,ris:26.2,cit:7,h:1,i10:0,a:0,b:1,total:5,first:4},
+  {rank:26,name:"DAOUDI",composite:4.65,ris:3.6,cit:45,h:4,i10:1,a:0,b:0,total:1,first:1},
+  {rank:27,name:"DJABRI",composite:4.50,ris:18.4,cit:8,h:2,i10:0,a:1,b:1,total:2,first:1},
+  {rank:28,name:"BOUTERNIKH",composite:3.86,ris:20.2,cit:2,h:1,i10:0,a:0,b:2,total:3,first:2},
+  {rank:29,name:"KACI",composite:3.63,ris:18.4,cit:5,h:1,i10:0,a:0,b:0,total:4,first:3},
+  {rank:30,name:"OULEFKI",composite:3.53,ris:23.8,cit:0,h:0,i10:0,a:1,b:0,total:5,first:1},
+  {rank:31,name:"BOUCHOUCHA",composite:2.99,ris:8.4,cit:6,h:2,i10:0,a:0,b:1,total:1,first:1},
+  {rank:32,name:"BOUGLIMINA",composite:2.75,ris:10.0,cit:18,h:1,i10:1,a:1,b:0,total:1,first:0},
+  {rank:33,name:"KHALFI",composite:2.73,ris:12.0,cit:9,h:1,i10:0,a:1,b:0,total:1,first:1},
+  {rank:34,name:"BRAHMI",composite:2.31,ris:0,cit:34,h:2,i10:1,a:0,b:0,total:0,first:0},
+  {rank:35,name:"LEKEHALI",composite:2.18,ris:8.4,cit:8,h:1,i10:0,a:0,b:0,total:2,first:2},
+  {rank:36,name:"BENSLIMANE",composite:2.13,ris:0,cit:20,h:2,i10:1,a:0,b:0,total:0,first:0},
+  {rank:37,name:"YAHIAOUI",composite:1.81,ris:12.0,cit:2,h:0,i10:0,a:1,b:0,total:1,first:1},
+  {rank:38,name:"AMROUNI",composite:1.78,ris:12.0,cit:0,h:0,i10:0,a:1,b:0,total:1,first:1},
+  {rank:39,name:"KHALFOUNE",composite:1.78,ris:12.0,cit:0,h:0,i10:0,a:1,b:0,total:1,first:1},
+  {rank:40,name:"CHELOUAH",composite:1.31,ris:0,cit:101,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:41,name:"GHEZZALI",composite:1.18,ris:0,cit:11,h:1,i10:1,a:0,b:0,total:0,first:0},
+  {rank:42,name:"BEHLOUL",composite:0.94,ris:0,cit:8,h:1,i10:0,a:0,b:0,total:0,first:0},
+  {rank:43,name:"BOUCHEFRA",composite:0.92,ris:0,cit:7,h:1,i10:0,a:0,b:0,total:0,first:0},
+  {rank:44,name:"MEDDOURENE",composite:0.87,ris:0,cit:3,h:1,i10:0,a:0,b:0,total:0,first:0},
+  {rank:45,name:"SACI",composite:0.59,ris:4.0,cit:0,h:0,i10:0,a:0,b:0,total:1,first:0},
+  {rank:46,name:"BELMAHDI",composite:0.51,ris:0,cit:39,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:47,name:"MOUSSAOUI",composite:0.46,ris:3.0,cit:1,h:0,i10:0,a:0,b:0,total:1,first:0},
+  {rank:48,name:"DJEDOUI",composite:0.43,ris:0,cit:33,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:49,name:"CHERFAOUI",composite:0.27,ris:0,cit:21,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:50,name:"KHTAOUI",composite:0.25,ris:0,cit:19,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:51,name:"AMIOUR",composite:0.12,ris:0,cit:9,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:52,name:"AZAZGA",composite:0.04,ris:0,cit:3,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:53,name:"BENZENATI",composite:0.03,ris:0,cit:2,h:0,i10:0,a:0,b:0,total:0,first:0},
+  {rank:54,name:"HAMIDOUCHE",composite:0.01,ris:0,cit:1,h:0,i10:0,a:0,b:0,total:0,first:0},
+];
+
+const medals = {1:'🥇',2:'🥈',3:'🥉'};
+const maxC = data[0].composite;
+const tierClass = r => r<=10?'t1':r<=25?'t2':r<=39?'t3':'t4';
+
+const tbody = document.getElementById('tbl-body');
+data.forEach(d => {
+  const pct = Math.round((d.composite/maxC)*100);
+  const med = medals[d.rank]?`<span class="medal">${medals[d.rank]}</span>`:'';
+  const tc = tierClass(d.rank);
+  tbody.innerHTML += `<tr>
+    <td class="td-rank">${med}${d.rank}</td>
+    <td class="td-name"><span class="tier-dot ${tc}"></span>${d.name}</td>
+    <td class="td-composite">${d.composite.toFixed(2)}</td>
+    <td class="td-ris">${d.ris>0?d.ris.toFixed(1):'—'}</td>
+    <td class="td-cit">${d.cit>0?d.cit.toLocaleString():'—'}</td>
+    <td class="td-h">${d.h>0?d.h:'—'}</td>
+    <td class="td-i10">${d.i10>0?d.i10:'—'}</td>
+    <td class="td-a">${d.a>0?d.a:'—'}</td>
+    <td class="rc" style="color:var(--tier2);font-weight:600">${d.b>0?d.b:'—'}</td>
+    <td class="td-pubs">${d.total>0?d.total:'—'}</td>
+    <td class="rc" style="color:var(--gold);font-weight:700">${d.first>0?d.first:'—'}</td>
+    <td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div></td>
+  </tr>`;
+});
+</script>
+</body>
+</html>
